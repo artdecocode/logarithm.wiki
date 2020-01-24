@@ -37,7 +37,7 @@ Creates a new pipeline with `geoip` and `user_agent` processors.
 user:~$ logarithm es.local:9200 -p info2
 ```
 
-<pre>Creating a pipeline info2<a id="_ind2" href="#_ind2"><img src=".documentary/indicatrix.gif"></a>
+<pre>Creating a pipeline info2<a id="_ind1" href="#_ind1"><img src=".documentary/indicatrix.gif"></a>
 Pipeline info2 created.</pre>
 
 <p align="center"><a href="#table-of-contents">
@@ -53,5 +53,5 @@ user:~$ logarithm es.local:9200 -p info2 -d
 ```
 
 <pre>Are you sure you want to delete pipeline info2 (y/n): [n] y
-Removing info2 pipeline<a id="_ind1" href="#_ind1"><img src=".documentary/indicatrix.gif"></a>
+Removing info2 pipeline<a id="_ind2" href="#_ind2"><img src=".documentary/indicatrix.gif"></a>
 Pipeline info2 removed.</pre>
